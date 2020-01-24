@@ -46,7 +46,7 @@ uri -l|--list-streams
 </pre></dt>
 <dd>
 Get own content provider URI for specified file or stream or close previously opened stream.
-Command exits immediately unless <code>-w|--wait</code> is specified.
+<br/>Command exits immediately unless <code>-w|--wait</code> is specified.
 In case of stream, the <code>&lt;URI&gt;</code> will automatically be unbound
 when stream is read to its EOF or it can be closed by
 <code>-c|--close-stream &lt;URI&gt;</code> option.
@@ -73,7 +73,7 @@ when stream is read to its EOF or it can be closed by
 </pre></dt>
 <dd>
 Open for view / edit with appropriate temporary access rights.
-Command exits immediately.
+<br/>Command exits immediately.
 <ul type="none">
 <li><code>-N|--notify</code> &#x2014; post a notification instead of open the chooser dialog.</li>
 <li><code>-m|--mime &lt;mime&gt;</code> &#x2014; Mime type, <code>*/*</code> - default.</li>
@@ -103,7 +103,7 @@ send [&lt;options...&gt;] [--] [&lt;file|URI&gt;]
 <dd>
 Send (android.intent.action.SEND).
 If no <code>&lt;file|URI&gt;</code> is specified, stdin is used.
-Command exits after a stream was sent or immediately
+<br/>Command exits after a stream was sent or immediately
 if a file or URI is specified.
 <ul type="none">
 <li><code>-N|--notify</code> &#x2014; post a notification instead of open the chooser dialog.</li>
@@ -130,9 +130,12 @@ Show document picker dialog and put the selected content (or its URI) to:
 if <code>&lt;path&gt;</code> is a directory;</li>
 <li>stdout if nothing is specified.</li>
 </ul>
-Command exits after content was received or right after chooser dialog result
+The <code>http</code> an <code>https</code> schemes are also supported along with
+the <code>content</code> and <code>file</code> ones.
+<br/>Command exits after content was received or right after chooser dialog result
 if a URI is specified.
 <ul type="none">
+<li><code>--insecure</code> &#x2014; connect via HTTPS even in case of invalid certificate.</li>
 <li><code>-N|--notify</code> &#x2014; post a notification instead of open the chooser dialog.</li>
 <li><code>-m|--mime &lt;mime&gt;</code> &#x2014; Mime type, <code>*/*</code> - default.</li>
 <li><code>-p|--prompt &lt;prompt&gt;</code> &#x2014; to show in chooser dialog.</li>
@@ -149,10 +152,11 @@ copy [-f|--force] [-fp|--from-path|-fu|--from-uri &lt;from&gt;] [-tp|--to-path|-
 </pre></dt>
 <dd>
 Copy content. Only single files are supported now.
+Source URI scheme could be <code>content</code>, <code>http</code> or <code>https</code>.
 If <code>&lt;from&gt;</code> or <code>&lt;to&gt;</code> is not specified,
 stdin or stdout will be used respectively.
-<code>&lt;to&gt;</code> can be a directory*.
 <ul type="none">
+<li><code>--insecure</code> &#x2014; connect via HTTPS even in case of invalid certificate.</li>
 <li><code>-f|--force</code> &#x2014; permit destination overwriting.</li>
 </ul>
 </dd><br/>
@@ -162,8 +166,11 @@ cat [&lt;URI&gt; ...]
 </pre></dt>
 <dd>
 Concatenate the stdin (if not a tty or no arguments given)
-and specified Android URIs content to the stdout.
-Command exits immediately.
+and specified URIs content to the stdout.
+URIs scheme could be <code>content</code>, <code>http</code> or <code>https</code>.
+<ul type=\"none\">
+<li><code>--insecure</code> &#x2014; connect via HTTPS even in case of invalid certificate.</li>
+</ul>
 <h5>Examples:</h5>
 <pre>
 $TERMSH cat content://$APP_ID.linksprovider/html/some_url_to_be_wrapped_into_html
