@@ -1,7 +1,8 @@
 # Another Term
 ## What it is
 
-The successor of Another Term Lite
+The successor of Another Term Lite.
+
 See [README.md](https://github.com/green-green-avk/AnotherTerm/blob/master/README.md).
 
 Initially it was decided to fill the gap in USB serial dongle terminals
