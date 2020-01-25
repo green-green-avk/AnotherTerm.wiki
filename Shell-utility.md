@@ -168,7 +168,7 @@ cat [&lt;URI&gt; ...]
 Concatenate the stdin (if not a tty or no arguments given)
 and specified URIs content to the stdout.
 URIs scheme could be <code>content</code>, <code>http</code> or <code>https</code>.
-<ul type=\"none\">
+<ul type="none">
 <li><code>--insecure</code> &#x2014; connect via HTTPS even in case of invalid certificate.</li>
 </ul>
 <h5>Examples:</h5>
