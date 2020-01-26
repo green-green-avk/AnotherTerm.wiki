@@ -20,4 +20,4 @@ Built-in SSH client has also been added.
 * no \`am' command analog yet;
 * no commands to access phone features like battery stats, location etc.;
 * it's supposed to use PRoot with existing Linux repositories, see [related PRoot clone](https://github.com/green-green-avk/proot) and [its build scripts and prebuilt binaries for Android](https://github.com/green-green-avk/build-proot-android).
-* [libusb support on nonrooted Android](https://github.com/green-green-avk/AnotherTerm/wiki/Installing-libusb-for-nonrooted-Android).
+* [[libusb support on nonrooted Android|Installing-libusb-for-nonrooted-Android]].
