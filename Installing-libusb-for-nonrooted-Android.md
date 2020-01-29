@@ -2,7 +2,7 @@ This approach could give you a way to, for example, flashing and debugging of MC
 
 In contrast with Termux, there is no special command line utility for it: the helper service is already running inside Another Term.
 
-It's supposed to use a PRooted environment to install this libusb version (see https://github.com/green-green-avk/AnotherTermLite/wiki/Installing-Linux-under-PRoot first).
+It's supposed to use a PRooted environment to install this libusb version (see https://github.com/green-green-avk/AnotherTerm/wiki/Installing-Linux-under-PRoot first).
 
 Steps to build it right on your phone:
 1) Install `git` `binutils` `gcc` `g++` `make` `m4` `autoconf` `automake` `libtool` `gettext` under your target environment.
