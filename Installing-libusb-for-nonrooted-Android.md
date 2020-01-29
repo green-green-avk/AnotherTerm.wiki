@@ -4,11 +4,10 @@ In contrast with Termux, there is no special command line utility for it: the he
 
 It's supposed to use a PRooted environment to install this libusb version (see https://github.com/green-green-avk/AnotherTerm/wiki/Installing-Linux-under-PRoot first).
 
-Steps to build it right on your phone:
-1) Install `git` `binutils` `gcc` `g++` `make` `m4` `autoconf` `automake` `libtool` `gettext` under your target environment.
-2) `git clone https://github.com/green-green-avk/libusb-1.0.23-android-helper-service-patch`.
-3) `cd` into it and run `./bootstrap.sh`.
-4) `./configure --prefix=/opt/libusb --enable-android-helper=$APP_ID.libusb` (`APP_ID` is defined by Another Term).
-5) `make && make install`.
-6) Add `/opt/libusb/lib` into `LD_LIBRARY_PATH`.
-7) Try `lsusb` to test. (Don't forget that busybox version of libusb is statically linked, so install usbutils package first (in case of Alpine Linux at least))
+Script to build it right on your phone:
+
+[install-patched-libusb-1.0.23.sh](https://github.com/green-green-avk/AnotherTerm-scripts/blob/master/install-patched-libusb-1.0.23.sh)
+
+`( S=install-linuxcontainers-Debian.sh ; "$TERMSH" copy -f -fu "https://raw.githubusercontent.com/green-green-avk/AnotherTerm-scripts/master/$S" -tp . && chmod 755 $S && ./$S )`
+
+See also https://github.com/green-green-avk/AnotherTermLite/wiki/Installing-libusb-for-nonrooted-Android .
