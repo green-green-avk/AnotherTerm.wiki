@@ -6,7 +6,7 @@ It's supposed to use a PRooted environment to install this libusb version (see h
 
 Script to build it right on your phone:
 
-[install-patched-libusb-1.0.23.sh](https://github.com/green-green-avk/AnotherTerm-scripts/blob/master/install-patched-libusb-1.0.23.sh)
+* [install-patched-libusb-1.0.23.sh - for Debian and supposedly Ubuntu](https://github.com/green-green-avk/AnotherTerm-scripts/blob/master/install-patched-libusb-1.0.23.sh)
 
 `( S=install-linuxcontainers-Debian.sh ; "$TERMSH" copy -f -fu "https://raw.githubusercontent.com/green-green-avk/AnotherTerm-scripts/master/$S" -tp . && chmod 755 $S && ./$S )`
 
