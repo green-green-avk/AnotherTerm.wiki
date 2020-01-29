@@ -208,7 +208,12 @@ Connect to an USB serial dongle and use stdin / stdout.
 <li>flowcontrol: <code>off</code>, <code>xon_xoff</code>, <code>rts_cts</code>, <code>dsr_dtr</code></li>
 </ul>
 <p><b>Default:</b> <code>9600/8/1/none/off</code></p>
-</dd>
+</dd><br/>
+
+<dt><pre>
+arch
+</pre></dt>
+<dd>Show current device supported architectures list from the most preferable to use to the least preferable.</dd><br/>
 
 </dl>
 
