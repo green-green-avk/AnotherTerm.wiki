@@ -1,6 +1,6 @@
 Install scripts:
 
-* [Different distributions from linuxcontainers.org](https://github.com/green-green-avk/AnotherTerm-scripts/blob/master/install-linuxcontainers.sh) ([Full list](https://us.images.linuxcontainers.org/meta/1.0/index-user))
+* [Different distributions from linuxcontainers.org](https://github.com/green-green-avk/AnotherTerm-scripts/blob/master/install-linuxcontainers.sh) ([Full list](https://us.images.linuxcontainers.org/)/[Index file](https://us.images.linuxcontainers.org/meta/1.0/index-user))
 
 Copypasta:
 
