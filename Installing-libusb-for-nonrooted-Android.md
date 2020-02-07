@@ -4,9 +4,11 @@ In contrast with Termux, there is no special command line utility for it: the he
 
 It's supposed to use a PRooted environment to install this libusb version (see https://github.com/green-green-avk/AnotherTerm/wiki/Installing-Linux-under-PRoot first).
 
-Script to build it right on your phone:
+Script to build it right on your phone (under PRooted Linux and with `bash` installed):
 
 * [install-patched-libusb-1.0.23.sh - for Debian, Alpine, CentOS and supposedly Ubuntu](https://github.com/green-green-avk/AnotherTerm-scripts/blob/master/install-patched-libusb-1.0.23.sh)
+
+Copy-paste snippet to download, build and install:
 
 `( S=install-patched-libusb-1.0.23.sh ; "$TERMSH" copy -f -fu "https://raw.githubusercontent.com/green-green-avk/AnotherTerm-scripts/master/$S" -tp . && chmod 755 $S && ./$S )`
 
