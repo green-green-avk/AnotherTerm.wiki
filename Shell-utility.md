@@ -3,7 +3,7 @@ proper `TERMSH` variable definition by default.
 
 Note: Please, don't forget to define `TERMSH_UID` environment variable (see description below) in case, you are using any chrooted environment where emulated user ID is not the same as the real one.
 
-Manual as of version MkIb and later:
+Manual as of version *MkIe* and later:
 
 <h3>Location</h3>
 
@@ -213,7 +213,12 @@ Connect to an USB serial dongle and use stdin / stdout.
 <dt><pre>
 arch
 </pre></dt>
-<dd>Show current device supported architectures list from the most preferable to use to the least preferable.</dd><br/>
+<dd>Show this device supported architectures list from the most preferable to use to the least preferable.</dd><br/>
+
+<dt><pre>
+sdk
+</pre></dt>
+<dd>Show this device Android SDK version.</dd><br/>
 
 </dl>
 
@@ -224,9 +229,5 @@ arch
 
 <h4>Environment variables:</h4>
 <ul type="none">
-<li><code>TERMSH_UID</code> &#x2014; a real UID of this application used for spoofing detection. It should be set by the user in case the emulated UID is different (chrooted environment, for example).
-It's actual before Android 6.0:
-<a href="https://android.googlesource.com/platform/external/sepolicy/+/android-6.0.1_r81/untrusted_app.te#141">
-https://android.googlesource.com/platform/external/sepolicy/+/android-6.0.1_r81/untrusted_app.te#141
-</a></li>
+<li><code>TERMSH_UID</code> &#x2014; a real UID of this application used for spoofing detection. It should be set by the user in case the emulated UID is different (chrooted environment, for example).</li>
 </ul>
