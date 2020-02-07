@@ -1,7 +1,7 @@
 Now it resides in the native libraries directory in order to prevent accidental deletion and the \`execute' field in the favorite editor contains
 proper `TERMSH` variable definition by default.
 
-Note: Please, don't forget to define `TERMSH_UID` environment variable (see description below) in case, you are using any chrooted environment where emulated user ID is not the same as the real one.
+**Note:** Please, don't forget to define `TERMSH_UID` environment variable (see description below) in case, you are using any chrooted environment where emulated user ID is not the same as the real one.
 
 Manual as of version *MkIe* and later:
 
