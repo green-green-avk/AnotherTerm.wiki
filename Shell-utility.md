@@ -178,7 +178,7 @@ URIs scheme could be <code>content</code>, <code>http</code> or <code>https</cod
 </ul>
 <h5>Examples:</h5>
 <pre>
-"$TERMSH" cat content://$APP_ID.linksprovider/html/some_url_to_be_wrapped_into_html
+"$TERMSH" cat "content://$APP_ID.linksprovider/html/some_url_to_be_wrapped_into_html"
 </pre>
 <pre>
 uri="$("$TERMSH" pick -u)"
