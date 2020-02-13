@@ -3,7 +3,7 @@ proper `TERMSH` variable definition by default.
 
 **Note:** Please, don't forget to define `TERMSH_UID` environment variable (see description below) in case, you are using any chrooted environment where emulated user ID is not the same as the real one.
 
-Manual as of version *MkIe* and later:
+Manual as of version *MkIg* and later:
 
 <h3>Location</h3>
 
@@ -11,7 +11,7 @@ Manual as of version *MkIe* and later:
 
 <h3>Usage</h3>
 
-<pre>$TERMSH [-r|--raw] &lt;command&gt; [&lt;args...&gt;]</pre>
+<pre>"$TERMSH" [-r|--raw] &lt;command&gt; [&lt;args...&gt;]</pre>
 <ul type="none">
 <li><code>-r|--raw</code> &#x2014; raw mode as set by <code>cfmakeraw()</code> libc function.
         (Beware, <kbd>Ctrl-C</kbd> etc. are not captured by the terminal in this mode.)</li>
@@ -25,6 +25,11 @@ Manual as of version *MkIe* and later:
 help
 </pre></dt>
 <dd>This message.</dd><br/>
+
+<dt><pre>
+version
+</pre></dt>
+<dd>Show this application version.</dd><br/>
 
 <dt><pre>
 notify [-i|--id &lt;id&gt;] [--] [&lt;message&gt;]
@@ -90,7 +95,7 @@ to use <code>&lt;package&gt;</code> as it\'s prefix:<br/>
 </ul>
 <h5>Example:</h5>
 <pre>
-$TERMSH view -r 'green_green_avk.anotherterm.FavoriteEditorActivity' -u 'local-terminal:/opts?execute=my_awesome_script'
+"$TERMSH" view -r 'green_green_avk.anotherterm.FavoriteEditorActivity' -u 'local-terminal:/opts?execute=my_awesome_script'
 </pre>
 </li>
 <li><code>-u|--uri</code> &#x2014; use URI instead of file.</li>
@@ -143,8 +148,8 @@ if a URI is specified.
 <li><code>-f|--force</code> &#x2014; permit destination overwriting.</li>
 </ul>
 <h5>Examples:</h5>
-<pre>$TERMSH pick .</pre>
-<pre>$TERMSH pick | tar -zxv</pre>
+<pre>"$TERMSH" pick .</pre>
+<pre>"$TERMSH" pick | tar -zxv</pre>
 </dd><br/>
 
 <dt><pre>
@@ -173,7 +178,7 @@ URIs scheme could be <code>content</code>, <code>http</code> or <code>https</cod
 </ul>
 <h5>Examples:</h5>
 <pre>
-$TERMSH cat content://$APP_ID.linksprovider/html/some_url_to_be_wrapped_into_html
+"$TERMSH" cat content://$APP_ID.linksprovider/html/some_url_to_be_wrapped_into_html
 </pre>
 <pre>
 uri="$("$TERMSH" pick -u)"
