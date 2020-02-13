@@ -176,8 +176,8 @@ URIs scheme could be <code>content</code>, <code>http</code> or <code>https</cod
 $TERMSH cat content://$APP_ID.linksprovider/html/some_url_to_be_wrapped_into_html
 </pre>
 <pre>
-uri="`$TERMSH pick -u`"
-$TERMSH cat "$uri" > "`$TERMSH name \"$uri\"`.new"
+uri="$("$TERMSH" pick -u)"
+"$TERMSH" cat "$uri" > "$("$TERMSH" name "$uri").new"
 </pre>
 </dd><br/>
 
@@ -209,6 +209,24 @@ Connect to an USB serial dongle and use stdin / stdout.
 </ul>
 <p><b>Default:</b> <code>9600/8/1/none/off</code></p>
 </dd><br/>
+
+<dt><pre>
+uri-encode &lt;string&gt; [&lt;allowed&gt;]
+</pre></dt>
+<dd>URL-escape a <code>&lt;string&gt;</code> but don't touch characters from
+an <code>&lt;allowed&gt;</code> string.
+<p>If the <code>&lt;allowed&gt;</code> is not specified,
+<code>java.net.URLEncode.encode(string, "UTF8")</code> will be used.
+It escapes according to the <code>application/x-www-form-urlencoded</code> MIME format.</p>
+<p>If the <code>&lt;allowed&gt;</code> is specified (even empty),
+<code>android.net.Uri.encode(string, allowed)</code> will be used.
+<code>[A-Za-z0-9_!.~\'()*-]</code> are always unaffected.</p>
+</dd><br/>
+
+<dt><pre>
+uri-decode &lt;string&gt;
+</pre></dt>
+<dd>URL-unescape a <code>&lt;string&gt;</code>.</dd><br/>
 
 <dt><pre>
 arch
