@@ -20,5 +20,5 @@ Built-in SSH client has also been added.
         ... | $TERMSH serial 9600 | ...
 
 * passing content between shell and Android applications (implemented a bit better than in Termux as long as it passes opened descriptors via the SCM_RIGHTS message instead of copying data);
-* no \`am' command analog yet;
+* no `am` command analog yet;
 * no commands to access phone features like battery stats, location etc. yet.
