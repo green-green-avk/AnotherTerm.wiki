@@ -1,8 +1,8 @@
 # About sandboxes
 
-PRoot can provide sandboxing on some level with relatively fine access permissions granularity.
+**PRoot** is able to isolate a rootfs environment on some level with relatively fine access permissions granularity.
 The only thing it can't manage is the **termsh**.
-In order to provide a fine granularity access control, a dedicated mechanism has been created:
+This is the way this access control has been implemented:
 
 * Each connection settings element aka "favorite" has permission settings.
 * Each terminal window has a session data with an instance of these permission settings connected to it.
