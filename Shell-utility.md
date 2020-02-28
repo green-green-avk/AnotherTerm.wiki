@@ -27,11 +27,6 @@ help
 <dd>This message.</dd><br/>
 
 <dt><pre>
-version
-</pre></dt>
-<dd>Show this application version.</dd><br/>
-
-<dt><pre>
 notify [-i|--id &lt;id&gt;] [--] [&lt;message&gt;]
 notify -r|--remove -i|--id &lt;id&gt;
 </pre></dt>
@@ -234,14 +229,20 @@ uri-decode &lt;string&gt;
 <dd>URL-unescape a <code>&lt;string&gt;</code>.</dd><br/>
 
 <dt><pre>
-arch
+has-favorite &lt;name&gt; &lt;execute&gt;
 </pre></dt>
-<dd>Show this device supported architectures list from the most preferable to use to the least preferable.</dd><br/>
+<dd>Return <code>0</code> exit code if a favorite named <code>&lt;name&gt;</code> exists,
+<code>2</code> otherwise.
+<p><em>'Favorite management' permission must be granted in a favorite starting the shell from which
+this command is called.</em></p></dd><br/>
 
 <dt><pre>
-sdk
+create-shell-favorite &lt;name&gt; &lt;execute&gt;
 </pre></dt>
-<dd>Show this device Android SDK version.</dd><br/>
+<dd>Create a shell favorite named <code>&lt;name&gt;</code>
+executing <code>&lt;execute&gt;</code> script string. It fails if <code>&lt;name&gt;</code> is already in use.
+<p><em>'Favorite management' permission must be granted in a favorite starting the shell from which
+this command is called.</em></p></dd><br/>
 
 </dl>
 
