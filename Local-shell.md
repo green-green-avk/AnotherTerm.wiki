@@ -12,6 +12,6 @@ and is used by **termsh** to determine its rights.
 
 # Dedicated menu options
 
-<kbd>Send SIGINT</kbd> and <kbd>Send SIGHUP</kbd> &#x2014; If the terminal is in a mode when it does not intercept some control bytes. These options send appropriate signals to the foreground process group.
+<kbd>Send SIGINT</kbd> and <kbd>Send SIGHUP</kbd> &#x2014; If the terminal is in a mode, it does not intercept control bytes, these options help you send appropriate signals to the foreground process group.
 
 <kbd>Revoke permissions</kbd> &#x2014; Tools (only **termsh** now) for interaction with the Android environment are supposed to be controlled on what they can do. This option removes any granted permissions from the current session permanently.
