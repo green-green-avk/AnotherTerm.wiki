@@ -1,3 +1,13 @@
+# Environment
+
+Android has a Linux kernel and permits applications to execute arbitrary binaries with some restrictions comparing to a usual Linux box. It's amazing.
+
+### Some notes
+
+* Android preserves the right to kill all the processes related to an application. If you want to run some daemon, keep open one terminal window at least in order to keep it alive.
+
+* *\<more to come...\>*
+
 # About sandboxes
 
 **PRoot** is able to isolate a rootfs environment on some level with relatively fine access permissions granularity.
@@ -12,6 +22,6 @@ and is used by **termsh** to determine its rights.
 
 # Dedicated menu options
 
-<kbd>Send SIGINT</kbd> and <kbd>Send SIGHUP</kbd> &#x2014; If the terminal is in a mode, it does not intercept control bytes, these options help you send appropriate signals to the foreground process group.
+<kbd>Send SIGINT</kbd> and <kbd>Send SIGHUP</kbd> &#x2014; If the terminal is in a mode, it does not intercept control bytes, these options help to send appropriate signals to the foreground process group.
 
 <kbd>Revoke permissions</kbd> &#x2014; Tools (only **termsh** now) for interaction with the Android environment are supposed to be controlled on what they can do. This option removes any granted permissions from the current session permanently.
