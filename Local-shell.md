@@ -1,13 +1,3 @@
-# Environment
-
-Android has a Linux kernel and permits applications to execute arbitrary binaries with some restrictions comparing to a usual Linux box. It's amazing.
-
-### Some notes
-
-* Android preserves the right to kill all the processes related to an application. If you want to run some daemon, keep open one terminal window at least in order to keep it alive.
-
-* *\<more to come...\>*
-
 # About sandboxes
 
 **PRoot** is able to isolate a rootfs environment on some level with relatively fine access permissions granularity.
