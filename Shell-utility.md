@@ -234,7 +234,7 @@ has-favorite &lt;name&gt;
 <dd>Return <code>0</code> exit code if a favorite named <code>&lt;name&gt;</code> exists,
 <code>2</code> otherwise.
 <p><em>'Favorite management' permission must be granted in a favorite starting the shell from which
-this command is called.</em></p></dd><br/>
+this command is called. Exit code <code>1</code> will be returned otherwise.</em></p></dd><br/>
 
 <dt><pre>
 create-shell-favorite &lt;name&gt; &lt;execute&gt;
@@ -242,7 +242,7 @@ create-shell-favorite &lt;name&gt; &lt;execute&gt;
 <dd>Create a shell favorite named <code>&lt;name&gt;</code>
 executing <code>&lt;execute&gt;</code> script string. It fails if <code>&lt;name&gt;</code> is already in use.
 <p><em>'Favorite management' permission must be granted in a favorite starting the shell from which
-this command is called.</em></p></dd><br/>
+this command is called. Exit code <code>1</code> will be returned otherwise.</em></p></dd><br/>
 
 </dl>
 
