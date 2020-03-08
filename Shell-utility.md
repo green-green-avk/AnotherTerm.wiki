@@ -229,7 +229,7 @@ uri-decode &lt;string&gt;
 <dd>URL-unescape a <code>&lt;string&gt;</code>.</dd><br/>
 
 <dt><pre>
-has-favorite &lt;name&gt; &lt;execute&gt;
+has-favorite &lt;name&gt;
 </pre></dt>
 <dd>Return <code>0</code> exit code if a favorite named <code>&lt;name&gt;</code> exists,
 <code>2</code> otherwise.
