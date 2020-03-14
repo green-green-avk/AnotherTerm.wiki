@@ -10,6 +10,8 @@ This is the way this access control has been implemented:
 and is used by **termsh** to determine its rights.
 * The session data is revoked when the terminal window is closed.
 
+Another concern was about checking the server side credentials from inside of a PRooted environment to filter out possible spoofing. It has been solved by introducing `TERMSH_UID` environment variable to be set the real UID.
+
 # Dedicated menu options
 
 <kbd>Send SIGINT</kbd> and <kbd>Send SIGHUP</kbd> &#x2014; If the terminal is in a mode, it does not intercept control bytes, these options help to send appropriate signals to the foreground process group.
