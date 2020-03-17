@@ -1,4 +1,4 @@
-They resembles the **Termux** ones but with flexible permissions and ability to add them in new APKs.
+They resembles the **Termux** ones but with an access control and an ability to add them by creating new APKs (without recompiling the existing common one).
 
 ### Plugins list
 *Coming soon...*
