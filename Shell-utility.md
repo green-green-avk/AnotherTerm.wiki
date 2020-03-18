@@ -244,6 +244,13 @@ executing <code>&lt;execute&gt;</code> script string. It fails if <code>&lt;name
 <p><em>'Favorite management' permission must be granted in a favorite starting the shell from which
 this command is called. Exit code <code>1</code> will be returned otherwise.</em></p></dd><br/>
 
+<dt><pre>
+plugin &lt;package_name&gt;
+</pre></dt>
+<dd>Execute a plugin specified by <code>&lt;package_name&gt;</code>.
+<p><em>'Plugins execution' permission must be granted in a favorite starting the shell from which
+this command is called. Exit code <code>1</code> will be returned otherwise.</em></p></dd><br/>
+
 </dl>
 
 <h4>Notes:</h4>
