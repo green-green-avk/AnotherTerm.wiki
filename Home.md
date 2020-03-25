@@ -12,13 +12,13 @@ Built-in SSH client has also been added.
 
 ## Shell features
 
-* see [[command list|shell utility]];
-* it's supposed to use PRoot with existing Linux repositories, see [[Installing Linux under PRoot]];
+* passing content between shell and Android applications — [[termsh commands list|shell utility]];
+* [[shell plugins]] in separate APKs with dev API and signature checking;
+* it's supposed to use PRoot with existing Linux repositories — [[Installing Linux under PRoot]];
 * [[libusb support on nonrooted Android|Installing-libusb-for-nonrooted-Android]];
 * access USB serial dongle right from the shell:
 
         ... | $TERMSH serial 9600 | ...
 
-* passing content between shell and Android applications (implemented a bit better than in Termux as long as it passes opened descriptors via the SCM_RIGHTS message instead of copying data);
-* no `am` command analog yet;
-* but see [[Shell plugins]].
+* implemented a bit better than Termux: passing descriptors via *SCM_RIGHTS* messages instead of copying data / credentials checking;
+* but no `am` command analog yet.
