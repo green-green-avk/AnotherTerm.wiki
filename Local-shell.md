@@ -1,3 +1,11 @@
+# Environment	
+
+Android has a Linux kernel and permits applications to execute arbitrary binaries with some restrictions comparing to a usual Linux box. Some people see it as the main Android advantage against iOS. iOS requires Qemu emulation to run arbitrary binaries that significantly impacts performance.
+
+### Some notes	
+
+* Android preserves the right to kill all the processes related to an application. If you want to run some daemon, keep open at least one terminal window in order to keep it alive.
+
 # About sandboxes
 
 **PRoot** is able to isolate a rootfs environment on some level with relatively fine access permissions granularity.
