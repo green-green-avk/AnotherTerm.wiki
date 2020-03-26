@@ -69,7 +69,7 @@ when stream is read to its EOF or it can be closed by
 </dd><br/>
 
 <dt><pre>
-[view|edit] [&lt;options...&gt;] [--] &lt;file|URI&gt;
+view|edit [&lt;options...&gt;] [--] &lt;file|URI&gt;
 </pre></dt>
 <dd>
 Open for view / edit with appropriate temporary access rights.
@@ -246,9 +246,10 @@ It fails with exit code <code>2</code> if <code>&lt;name&gt;</code> is already i
 this command is called. Exit code <code>1</code> will be returned otherwise.</em></p></dd><br/>
 
 <dt><pre>
-plugin &lt;package_name&gt;
+plugin &lt;package_name&gt; [&lt;args...&gt;]
+plugin -h|--help &lt;package_name&gt;
 </pre></dt>
-<dd>Execute a plugin specified by <code>&lt;package_name&gt;</code>.
+<dd>Execute a plugin specified by <code>&lt;package_name&gt;</code> or show its info page.
 <p><em>'Plugins execution' permission must be granted in a favorite starting the shell from which
 this command is called. Exit code <code>1</code> will be returned otherwise.</em></p></dd><br/>
 
