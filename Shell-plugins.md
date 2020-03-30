@@ -1,6 +1,6 @@
 They resembles the **Termux** ones but with an access control and an ability to add them by creating new APKs (without recompiling the existing common one).
 
-**Note:** Please, take into account that current plugins are have no UI for granting permissions for particular clients and release versions of my plugins (with some exceptions) will not work with **Another Term** signed by any key different from my own or Google Play release key. *TODO: to be solved later.* *Of course, feel free to recompile them as you wish with your own additional keys / UI.*
+**Note:** Please, take into account that my current plugins have no UI for granting permissions for particular clients. This means, release versions of these plugins (with some exceptions) will not work with **Another Term** signed by any key different from my own or Google Play release key. *TODO: to be solved later.* *Of course, feel free to recompile them as you wish with your own additional keys / UI.*
 
 ### Plugins list
 * <https://github.com/green-green-avk/AnotherTermShellPlugin-BatteryInfo>
