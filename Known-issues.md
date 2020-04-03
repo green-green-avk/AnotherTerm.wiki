@@ -17,3 +17,9 @@ with devices running Android 5.1.1 Lollipop.
 See <https://github.com/felHR85/UsbSerial/issues/142> for more details.
 
 The workaround looks impossible.
+
+# No READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE
+- Short answer: they are dangerous and not so useful, content providers (accessible via **termsh**) looks better.
+- Long answer: <https://github.com/green-green-avk/AnotherTermLite/issues/1>.
+
+But please, ask me if you think, you need it, I would change my mind.
