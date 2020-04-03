@@ -11,7 +11,7 @@ It seems, access to <code>/proc/self/fd/</code> is restricted for the Dalvik VM 
 The workaround is pretty simple but I'm lazy: the only know device is too old...
 Please, ask me if you think, you need it.
 
-# Usb UART dongles support
+# USB UART dongles support
 Due to an USB bug in Android itself, it's highly recommended not to use the USB UART
 with devices running Android 5.1.1 Lollipop.
 See <https://github.com/felHR85/UsbSerial/issues/142> for more details.
