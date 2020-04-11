@@ -12,7 +12,7 @@ The workaround is pretty simple but I'm lazy: the only known affected device is 
 Please, ask me if you think, you need it.
 
 # "PRNG not seeded" error
-Affected devices:
+Affected devices (all are Android 4.4.X):
 * GT-I9060M (Samnsung Galaxy Grand Neo)
 * SM-G360H (Samnsung Galaxy Note II)
 * GT-I9060I (Samnsung Galaxy Grand Neo Plus)
