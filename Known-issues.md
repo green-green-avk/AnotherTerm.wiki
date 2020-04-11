@@ -11,6 +11,17 @@ It seems, access to <code>/proc/self/fd/</code> is restricted for the Dalvik VM 
 The workaround is pretty simple but I'm lazy: the only known affected device is too old...
 Please, ask me if you think, you need it.
 
+# "PRNG not seeded" error
+Affected devices:
+* GT-I9060M (Samnsung Galaxy Grand Neo)
+* SM-G360H (Samnsung Galaxy Note II)
+* GT-I9060I (Samnsung Galaxy Grand Neo Plus)
+
+The error affects the OpenSSL random number generator and thus the whole OpenSSH package and all the related software at least.
+See <https://github.com/bumptech/glide/issues/1510> for more info.
+
+The workaround seems possible. Please, ask me if you think, you need it.
+
 # USB UART dongles support
 Due to an USB bug in Android itself, it's highly recommended not to use the USB UART
 with devices running Android 5.1.1 Lollipop.
