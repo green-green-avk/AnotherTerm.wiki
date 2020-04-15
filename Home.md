@@ -20,5 +20,7 @@ Built-in SSH client has also been added.
 
         ... | $TERMSH serial 9600 | ...
 
-* implemented a bit better than Termux: passing descriptors via *SCM_RIGHTS* messages instead of copying data / credentials checking;
+* implemented a bit better than Termux:
+  * passing descriptors via *SCM_RIGHTS* ancillary messages instead of copying data;
+  * credentials checking;
 * but no `am` command analog yet.
