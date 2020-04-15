@@ -1,6 +1,6 @@
 # Screen mouse
 Not all Android setups have the same touch event propagation logic.
-As a result the screen mouse feature does not work properly on **Samsung Galaxy Note II** (SCH_I605) with Android 4.4.2 and **BLU Dash L2** with Android 6.0.
+As a result the screen mouse feature does not work properly on **Samsung Galaxy Note II** (SCH_I605) with Android 4.4.2.
 
 The workaround can be a bit complicated...
 Please, ask me if you think, you need it.
