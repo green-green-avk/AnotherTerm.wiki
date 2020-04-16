@@ -12,4 +12,4 @@ Copy-paste snippet to download, build and install:
 
 `( S=install-patched-libusb-1.0.23.sh ; "$TERMSH" copy -f -fu "https://raw.githubusercontent.com/green-green-avk/AnotherTerm-scripts/master/$S" -tp . && chmod 755 $S && ./$S )`
 
-**Note:** Don't forget that busybox is usually statically linked with libusb, so install `usbutils` package first if you want to use `lsusb` etc. (in case of Alpine Linux at least).
+**Note:** Don't forget that busybox is usually statically linked with libusb, so install `usbutils` package if you want to use `lsusb` etc. (in case of Alpine Linux at least).
