@@ -15,7 +15,7 @@ Built-in SSH client has also been added.
 * passing content between shell and Android applications — [[termsh commands list|shell utility]];
 * [[shell plugins]] in separate APKs with dev API and signature checking;
 * it's supposed to use PRoot with existing Linux repositories — [[Installing Linux under PRoot]];
-* [[libusb support on nonrooted Android|Installing-libusb-for-nonrooted-Android]];
+* [[libusb (with device enumeration and hot plug/unplug events) support on nonrooted Android|Installing-libusb-for-nonrooted-Android]];
 * access USB serial dongle right from the shell:
 
         ... | $TERMSH serial 9600 | ...
