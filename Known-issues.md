@@ -19,7 +19,7 @@ See <https://github.com/felHR85/UsbSerial/issues/142> for more details.
 The workaround looks impossible.
 
 # No READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE permissions
-- Short answer: they are dangerous and not so useful, content providers (accessible via **termsh**) looks better.
+- Short answer: they are dangerous and not so useful, application dedicated shared storage (see [[SHARED_DATA_DIR|Shell environment variables]]) and content providers (accessible via **termsh**) look a way better.
 - Long answer: <https://github.com/green-green-avk/AnotherTermLite/issues/1>.
 
 But please, ask me if you think, you need it, I would change my mind.
