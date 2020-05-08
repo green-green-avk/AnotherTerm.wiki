@@ -4,7 +4,7 @@ Technically any Linux distribution can be used:
 [debootstrap](https://wiki.debian.org/Debootstrap) utility to prepare a Debian rootfs for example;
 though I see no reason to ignore already prebuilt rootfses (see below).
 
-### Making it quick
+### Making it quick: linuxcontainers.org to the rescue
 
 Install scripts:
 
