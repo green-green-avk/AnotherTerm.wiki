@@ -13,14 +13,32 @@ Built-in SSH client has also been added.
 ## Shell features
 
 * passing content between shell and Android applications — [[termsh commands list|shell utility]];
+* implemented a bit better than Termux:
+  * passing descriptors via *SCM_RIGHTS* ancillary messages instead of copying data;
+  * credentials checking to prevent possible spoofing attacks;
 * [[shell plugins]] in separate APKs with dev API and signature checking;
 * it's supposed to use PRoot with existing Linux repositories — [[Installing Linux under PRoot]];
 * [[libusb (with device enumeration and hot plug/unplug events) support on nonrooted Android|Installing-libusb-for-nonrooted-Android]];
 * access USB serial dongle right from the shell:
+```bash
+... | $TERMSH serial 9600 | ...
+```
+  or **python3** for example:
+```python3
+import subprocess
 
-        ... | $TERMSH serial 9600 | ...
+class Serial:
+ def __init__(self):
+  self.proc = subprocess.Popen(('termsh', 'serial', '9600/8/2'), stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=None)
 
-* implemented a bit better than Termux:
-  * passing descriptors via *SCM_RIGHTS* ancillary messages instead of copying data;
-  * credentials checking;
+ def read(self, n):
+  return self.proc.stdout.read(n)
+
+ def write(self, v):
+  self.proc.stdin.write(v)
+  self.proc.stdin.flush()
+
+ def stop(self):
+  self.proc.terminate()
+```
 * but no `am` command analog yet.
