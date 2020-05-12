@@ -29,7 +29,7 @@ import subprocess
 
 class Serial:
  def __init__(self):
-  self.proc = subprocess.Popen(('termsh', 'serial', '9600/8/2'), stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=None)
+  self.proc = subprocess.Popen(('termsh', 'serial', '9600'), stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=None)
 
  def read(self, n):
   return self.proc.stdout.read(n)
