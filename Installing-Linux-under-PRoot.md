@@ -12,11 +12,13 @@ that could be installed just by copy-paste of a short quick install snippet (see
 
 ### Making it quick: linuxcontainers.org to the rescue
 
-Install scripts:
+Their images are licensed under: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-* [Different distributions from linuxcontainers.org](https://github.com/green-green-avk/AnotherTerm-scripts/blob/master/install-linuxcontainers.sh) ([Full list](https://us.images.linuxcontainers.org/)/[Index file](https://us.images.linuxcontainers.org/meta/1.0/index-user))
+List of the images: [Page](https://us.images.linuxcontainers.org/) / [Index file](https://us.images.linuxcontainers.org/meta/1.0/index-user)
 
-Copy-paste snippets for download and install:
+Install script source: <https://github.com/green-green-avk/AnotherTerm-scripts/blob/master/install-linuxcontainers.sh>
+
+Copy-paste snippets for download and install (you can specify any distribution and release from the list):
 
 * Debian Buster
 
