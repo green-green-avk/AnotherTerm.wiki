@@ -18,6 +18,8 @@ List of the images: [Page](https://us.images.linuxcontainers.org/) / [Index file
 
 Install script source: <https://github.com/green-green-avk/AnotherTerm-scripts/blob/master/install-linuxcontainers.sh>
 
+If you want to access the application's private directory (where all your PRoot rootfses with their metadata are located) from your PRooted environment, see `/etc/proot/run.cfg`.
+
 Copy-paste snippets for download and install (you can specify any distribution and release from the list):
 
 * Debian Buster
