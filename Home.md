@@ -40,5 +40,12 @@ class Serial:
 
  def stop(self):
   self.proc.terminate()
+
+ def __enter__(self):
+  return self
+
+ def __exit__(self):
+  self.stop()
+  return False
 ```
 * but no `am` command analog yet.
