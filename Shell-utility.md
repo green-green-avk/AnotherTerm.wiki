@@ -3,7 +3,7 @@ proper `TERMSH` variable definition by default.
 
 **Note:** Please, don't forget to define `TERMSH_UID` environment variable (see description below) in case, you are using any chrooted environment where emulated user ID is not the same as the real one.
 
-Manual as of version *MkIII* and later:
+Manual as of version <kbd>MkIII</kbd> and later:
 
 <h3>Location</h3>
 
