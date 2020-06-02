@@ -85,7 +85,7 @@ to send this intent to. <code>&lt;recipient&gt;</code> can be:
 <li>An activity of another application in form:
 <code>&lt;package&gt;/&lt;activity_class&gt;</code><br/>
 (<code>&lt;activity_class&gt;</code> can begin with a <code>.</code> (dot)
-to use <code>&lt;package&gt;</code> as it\'s prefix:<br/>
+to use <code>&lt;package&gt;</code> as it's prefix:<br/>
 <code>foo.bar/.Act</code> => <code>foo.bar/foo.bar.Act</code>).</li>
 </ul>
 <h5>Example:</h5>
