@@ -217,7 +217,7 @@ Connect to an USB serial dongle and use stdin / stdout.
 <p>* &#x2014; preserve current value</p>
 <p><b>Default:</b> <code>0/-/-/-/-</code></p>
 <p><b>Note:</b> Alas, UART port settings
-(&lt;baudrate&gt; &lt;databits&gt; &lt;stopbits&gt; &lt;parity&gt; &lt;flowcontrol&gt;)
+(<code>&lt;baudrate&gt;</code>, <code>&lt;databits&gt;</code>, <code>&lt;stopbits&gt;</code>, <code>&lt;parity&gt;</code>, <code>&lt;flowcontrol&gt;</code>)
 cannot be applied to Bluetooth dongles using the Android Bluetooth stack.<br/>
 See
 <a href="https://stackoverflow.com/a/23888958/13020093">https://stackoverflow.com/a/23888958/13020093</a>
