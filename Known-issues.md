@@ -24,8 +24,5 @@ See https://stackoverflow.com/a/23888958/13020093 for the details.
 
 The workaround looks impossible.
 
-# No READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE permissions
-- Short answer: they are dangerous and not so useful, application dedicated shared storage (see [[SHARED_DATA_DIR|Shell environment variables]]) and content providers (accessible via **termsh**) look a way better.
-- Long answer: <https://github.com/green-green-avk/AnotherTermLite/issues/1>.
-
-But please, ask me if you think, you need it, I would change my mind.
+# ~No READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE permissions~
+My mind has been changed.
