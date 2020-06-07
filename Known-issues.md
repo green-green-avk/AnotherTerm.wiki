@@ -24,5 +24,20 @@ See https://stackoverflow.com/a/23888958/13020093 for the details.
 
 The workaround looks impossible.
 
-# ~No READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE permissions~
-My mind has been changed.
+# Hardware input devices
+Please, be aware, that key mapping of hardware input devices is provided by device vendors
+and it could make some troubles.
+
+**For example:** *ASUS ZenFone 4 Max* has the hardware keyboard <kbd>Home</kbd>
+(`KEYCODE_MOVE_HOME`) key mapped as the Android middle (`KEYCODE_HOME`)
+button that makes it effectively invisible for applications.
+
+Most vendors also maps mouse right and middle buttons in some unexpected ways.
+Fortunately, mouse buttons mapping can usually be worked around relatively simply.
+Most usual right mouse button mapping as the Android <kbd>Back</kbd> (`KEYCODE_BACK`)
+button is supported by this application.
+
+There is also a possible general workaround by implementing own user-space HID device driver.
+
+In case of rooted device the problem does not exist though because it's possible to simply change
+appropriate mapping files.
