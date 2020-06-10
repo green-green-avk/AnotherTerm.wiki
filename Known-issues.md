@@ -20,7 +20,7 @@ The workaround looks impossible.
 
 # Bluetooth UART dongles support
 Alas, UART port settings (*baud rate*, *data bits*, *stop bits*, *parity*, *flow control*) cannot be applied to Bluetooth dongles using the Android Bluetooth stack.
-See https://stackoverflow.com/a/23888958/13020093 for the details.
+See <https://stackoverflow.com/a/23888958/13020093> for the details.
 
 The workaround looks impossible.
 
