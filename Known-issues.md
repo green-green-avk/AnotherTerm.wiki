@@ -9,7 +9,7 @@ Please, ask me if you think, you need it.
 # termsh
 It seems, access to `/proc/self/fd/` is restricted for the Dalvik VM process on **Samsung Galaxy Note II** (SCH_I605) with Android 4.4.2 if it executes bytecode from a signed APK. It effectively blocks new files creation by **termsh** (as it interferes with the chrooted paths resolution logic). The debug version of the **Another Term** APK with the default Android Studio signature works correct though.
 
-The workaround is relatively simple but looks pretty bad and I'm lazy:
+The workaround is relatively simple but pretty ugly and I'm lazy:
 the only known affected device is too old...
 Please, ask me if you think, you need it.
 
