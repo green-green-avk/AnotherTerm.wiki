@@ -1,5 +1,6 @@
 # Touch screen mouse
-Not all Android setups have the same touch event propagation logic.
+Not all Android setups have the same touch event propagation logic and could improperly support
+[`android:windowEnableSplitTouch="true"`](https://developer.android.com/reference/android/R.attr.html#windowEnableSplitTouch).
 As a result the touch screen mouse feature does not work properly on **Samsung Galaxy Note II** (SCH_I605) with Android 4.4.2.
 
 The workaround can be a bit complicated...
@@ -8,7 +9,8 @@ Please, ask me if you think, you need it.
 # termsh
 It seems, access to `/proc/self/fd/` is restricted for the Dalvik VM process on **Samsung Galaxy Note II** (SCH_I605) with Android 4.4.2 if it executes bytecode from a signed APK. It effectively blocks new files creation by **termsh** (as it interferes with the chrooted paths resolution logic). The debug version of the **Another Term** APK with the default Android Studio signature works correct though.
 
-The workaround is pretty simple but I'm lazy: the only known affected device is too old...
+The workaround is relatively simple but looks pretty bad and I'm lazy:
+the only known affected device is too old...
 Please, ask me if you think, you need it.
 
 # USB UART dongles support
