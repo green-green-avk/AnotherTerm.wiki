@@ -3,12 +3,12 @@
 
 The successor of [Another Term Lite](https://github.com/green-green-avk/AnotherTermLite).
 
-See [README.md](https://github.com/green-green-avk/AnotherTerm/blob/master/README.md).
-
 Initially it was decided to fill the gap in USB serial dongle terminals
 that provide features allow comfortable work without a hardware keyboard.
 However as time passed, it has grown into something closer to [Termux](https://termux.com/).
 Built-in SSH client has also been added.
+
+See [README.md](https://github.com/green-green-avk/AnotherTerm/blob/master/README.md).
 
 ## Shell features
 
